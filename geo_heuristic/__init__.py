@@ -1,0 +1,1 @@
+"""Enfoque B: heuristica geometrica."""
